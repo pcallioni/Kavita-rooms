@@ -10,7 +10,7 @@ import {
   OnInit,
   signal
 } from '@angular/core';
-import {ActivatedRoute, Router} from '@angular/router';
+import {ActivatedRoute, Router, RouterLink} from '@angular/router';
 import {BulkSelectionService} from '../cards/bulk-selection.service';
 import {SeriesAddedEvent} from '../_models/events/series-added-event';
 import {Library} from '../_models/library/library';
@@ -55,7 +55,7 @@ import {EmptyStateComponent} from "../shared/_components/empty-state/empty-state
     styleUrls: ['./library-detail.component.scss'],
     changeDetection: ChangeDetectionStrategy.OnPush,
     imports: [SideNavCompanionBarComponent, CardActionablesComponent,
-        CardDetailLayoutComponent, SeriesCardComponent, BulkOperationsComponent, DecimalPipe, TranslocoDirective, LoadingComponent, EmptyStateComponent]
+        CardDetailLayoutComponent, SeriesCardComponent, BulkOperationsComponent, DecimalPipe, TranslocoDirective, LoadingComponent, EmptyStateComponent, RouterLink]
 })
 export class LibraryDetailComponent implements OnInit {
 
